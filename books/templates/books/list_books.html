@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block title %}List Books{% endblock %}
+
+{% block content %}
+
+<h1>Books</h1>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Edition</th>
+        <th>Author</th>
+        <th>Publication Year</th>
+    </tr>
+
+    {% for book in books %}
+    <tr>
+        <td>{{ book.title }}</td>
+        <td>{{ book.edition }}</td>
+        <td>{{ book.author.name }}</td>
+        <td>{{ book.publication_year }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

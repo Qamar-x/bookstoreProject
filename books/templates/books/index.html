@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Online Bookstore{% endblock %}
+
+{% block content %}
+
+<h1>Welcome to Online Bookstore</h1>
+
+<img src="{% static 'bookstore.jpg' %}" alt="Bookstore">
+
+<p>Browse and manage books.</p>
+
+<ol>
+    <li><a href="{% url 'list_books' %}">Browse Books</a></li>
+    <li><a href="{% url 'add_book' %}">Add Book</a></li>
+    <li><a href="{% url 'search_books' %}">Search Books</a></li>
+</ol>
+
+{% endblock %}
